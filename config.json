@@ -1,5 +1,5 @@
 {
-  "revision": 21,
+  "revision": 22,
   "domains": {
     "jkanime": "jkanime.net",
     "tioanime": "tioanime.com"
@@ -9,21 +9,21 @@
   "disabledServers": [],
   "patterns": {},
   "update": {
-    "version": "1.8.4",
-    "build": 2020,
-    "notes": "- Arreglado: en Inicio, al bajar por las secciones, el contenido ya no se ve detrás de la hora y la batería.",
+    "version": "1.9.0",
+    "build": 2021,
+    "notes": "- Nueva sección «Temporada» en Descubrir: lo que se emite ahora, la temporada anterior y la siguiente, con cuenta atrás al próximo capítulo, filtros y si ya está disponible para ver. «Ver ahora» o «Añadir» con un toque.\n- Reproductor con gestos como YouTube: toca para ocultar los controles al momento y toca dos veces a un lado para saltar 10 segundos.\n- Avisos más tranquilos: un solo aviso por capítulo, sin repeticiones, como mucho 3 a la vez con un resumen del resto, y en Ajustes puedes apagar cada tipo por separado.",
     "assets": {
       "arm64-v8a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.8.4/aniken-1.8.4-arm64-v8a.apk",
-        "sha256": "f2771ea699f2775ecdcfb704d234fa3227633b4b6fa78122f050717077ad4242"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.9.0/aniken-1.9.0-arm64-v8a.apk",
+        "sha256": "d3f6c186df807aeaa923b89f7016204ecd03d31bb8d9b0aba9f40556c72f6c49"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.8.4/aniken-1.8.4-armeabi-v7a.apk",
-        "sha256": "d31c5d715569b831a3e644b504e931e40b315681e0281e6b798334ebd4066fa6"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.9.0/aniken-1.9.0-armeabi-v7a.apk",
+        "sha256": "66faf1c1ce2eab9948210f642415a85edbc58437b366936b1fb4c7c9aaa04412"
       },
       "x86_64": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.8.4/aniken-1.8.4-x86_64.apk",
-        "sha256": "7120e762740915809b2942c658bf0b9ac2f56ab0d95bf06c0a816261b7f42544"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.9.0/aniken-1.9.0-x86_64.apk",
+        "sha256": "9d49792124e03b190f27ad1cf19c484ffad751caed8fd290cbcc87583c38a1c8"
       }
     }
   }
