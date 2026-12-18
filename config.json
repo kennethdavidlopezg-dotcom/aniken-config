@@ -1,5 +1,5 @@
 {
-  "revision": 24,
+  "revision": 25,
   "domains": {
     "jkanime": "jkanime.net",
     "tioanime": "tioanime.com"
@@ -9,21 +9,21 @@
   "disabledServers": [],
   "patterns": {},
   "update": {
-    "version": "1.10.1",
-    "build": 2023,
-    "notes": "- «Para ti» vuelve a mostrar anime y manga al filtrar: si una de tus favoritas no se encontraba en AniList, se perdían todas las recomendaciones de anime y manga.\n- Fuera el texto «Desliza la tarjeta», y si un filtro se queda vacío ya no dice que lo tienes todo.\n- El aviso de guardar la copia en Drive sale como mucho una vez cada 30 días y su botón va dentro del aviso, igual que en el resto de avisos.\n- La barra de navegación de abajo ya no parece pegada al contenido.",
+    "version": "1.11.0",
+    "build": 2024,
+    "notes": "- Descubrir pasa a ser Explorar, con dos partes: Para ti y Directorio. El título cambia entre las dos, sin pestañas.\n- Directorio: se abre en la temporada actual con los estrenos, toda la temporada por popularidad y la próxima. Solo salen animes que se pueden ver en JKAnime o TioAnime, con su marca en la portada.\n- Desde el texto azul eliges anime o manga, cualquier temporada o todo el directorio de la A a la Z con buscador. La lupa va directa a la búsqueda.\n- Para ti avisa cuando una recomendación se puede ver en JK o Tio.\n- Calendario nuevo: vista de mes o de semana con puntos en los días con episodios, la lista del día debajo y «Mis series» o «Todo». Tocar un anime abre su ficha.",
     "assets": {
       "arm64-v8a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.10.1/aniken-1.10.1-arm64-v8a.apk",
-        "sha256": "a8acbd8fa6f6bf30bcb177354ee2b23330690745a88513f48d0806c61b92ec1d"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.11.0/aniken-1.11.0-arm64-v8a.apk",
+        "sha256": "ed00d40f1ecacca83822c5084d5e46bfe895cbbada587f3708f1d88144d3ed25"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.10.1/aniken-1.10.1-armeabi-v7a.apk",
-        "sha256": "a45bb14698e71a719db84cbb2a12795e149e9be37873151fd1d304dd1f0a23f0"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.11.0/aniken-1.11.0-armeabi-v7a.apk",
+        "sha256": "a5ffb0e3958385a72fb0b095a8c9cf4502da7f903464f573857118059cc8b895"
       },
       "x86_64": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.10.1/aniken-1.10.1-x86_64.apk",
-        "sha256": "74056f9f2574b16fff81894db95b779e93d11febca041b865d28e80522f3d2ca"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.11.0/aniken-1.11.0-x86_64.apk",
+        "sha256": "c3173fc4dbc759d9cc9e6ee20a0a5adb1cfeccdd46d2e54ceff2badc8a9e7c31"
       }
     }
   }
