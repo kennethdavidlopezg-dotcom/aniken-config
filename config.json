@@ -1,5 +1,5 @@
 {
-  "revision": 22,
+  "revision": 23,
   "domains": {
     "jkanime": "jkanime.net",
     "tioanime": "tioanime.com"
@@ -9,21 +9,21 @@
   "disabledServers": [],
   "patterns": {},
   "update": {
-    "version": "1.9.0",
-    "build": 2021,
-    "notes": "- Nueva sección «Temporada» en Descubrir: lo que se emite ahora, la temporada anterior y la siguiente, con cuenta atrás al próximo capítulo, filtros y si ya está disponible para ver. «Ver ahora» o «Añadir» con un toque.\n- Reproductor con gestos como YouTube: toca para ocultar los controles al momento y toca dos veces a un lado para saltar 10 segundos.\n- Avisos más tranquilos: un solo aviso por capítulo, sin repeticiones, como mucho 3 a la vez con un resumen del resto, y en Ajustes puedes apagar cada tipo por separado.",
+    "version": "1.10.0",
+    "build": 2022,
+    "notes": "- Temporada más limpia: la temporada se elige en el título, todos los filtros van en un solo botón, los estrenos salen en un carrusel de portadas grandes y la vista previa tiene un único botón principal.\n- «Para ti» abre al instante con tus últimas recomendaciones y las actualiza por detrás, mucho más rápido. Arriba, una tarjeta grande que puedes deslizar para añadir o pasar, y debajo filas «Porque te gustó…».\n- Inicio: al bajar hasta tu colección, el buscador, los filtros y las pestañas de estado se quedan fijos arriba. Los filtros activos se quitan con un toque y puedes ordenar por recientes, A-Z o progreso.",
     "assets": {
       "arm64-v8a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.9.0/aniken-1.9.0-arm64-v8a.apk",
-        "sha256": "d3f6c186df807aeaa923b89f7016204ecd03d31bb8d9b0aba9f40556c72f6c49"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.10.0/aniken-1.10.0-arm64-v8a.apk",
+        "sha256": "b204bb129238b3c33717f085644a8a383307bab41f794a785001d7811b3a21da"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.9.0/aniken-1.9.0-armeabi-v7a.apk",
-        "sha256": "66faf1c1ce2eab9948210f642415a85edbc58437b366936b1fb4c7c9aaa04412"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.10.0/aniken-1.10.0-armeabi-v7a.apk",
+        "sha256": "d8032c7611ccfb1c09d6d3a54f7a4d9ca4a5e2ea219556244ea54460df70a52d"
       },
       "x86_64": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.9.0/aniken-1.9.0-x86_64.apk",
-        "sha256": "9d49792124e03b190f27ad1cf19c484ffad751caed8fd290cbcc87583c38a1c8"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.10.0/aniken-1.10.0-x86_64.apk",
+        "sha256": "e041b6efaae365b0bdc9133e219e1c60ad11a65d333941fcf5ba358680d031c5"
       }
     }
   }
