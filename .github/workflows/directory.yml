@@ -1,0 +1,55 @@
+# Directorio de anime (JKAnime + TioAnime, unidos por id de AniList) y manga
+# de AniList, una vez al día. Si una web falla se mantiene su última lista
+# buena; si no cambia nada, no hay commit.
+name: Directorio
+
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: directory
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install cryptography==44.0.0
+      - name: Listas anteriores (AniList semanal y webs)
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: directory-cache-${{ github.run_id }}
+          restore-keys: directory-cache-
+      - name: Generar y firmar
+        run: python tool/build_directory.py
+        env:
+          DIRECTORY_SIGNING_KEY: ${{ secrets.DIRECTORY_SIGNING_KEY }}
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .cache
+          key: directory-cache-${{ github.run_id }}
+      - name: Publicar si ha cambiado
+        run: |
+          if [ ! -s directory.json.sig ]; then
+            echo "Sin firma: no se publica"; exit 1
+          fi
+          git add directory.json directory.json.sig directory_unmatched.txt
+          if git diff --cached --quiet; then
+            echo "Sin cambios"; exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Directorio $(date -u +%F)"
+          git push

@@ -1,0 +1,3 @@
+{
+  "_help": "Correcciones a mano: \"jk:slug\" o \"tio:slug\" -> id de AniList, o null para dejarlo sin emparejar. Los que no encajan salen en directory_unmatched.txt."
+}
