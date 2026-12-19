@@ -1,7 +1,7 @@
 """Builds directory.json: the anime of JKAnime and TioAnime, merged by AniList ID.
 
 The list comes from the two sites, so only what can be watched in the app is
-shown. AniList only adds the season, cover, score and popularity. Manga comes
+shown. AniList only adds the season, cover, score, popularity and genres. Manga comes
 from AniList, limited to popular, non-adult titles.
 
     python tool/build_directory.py            # full run
@@ -167,7 +167,7 @@ def scrape_tio() -> list[dict]:
 # --- AniList -----------------------------------------------------------------
 
 _FIELDS = """id format season seasonYear startDate { year } episodes status
-  averageScore popularity isAdult synonyms
+  averageScore popularity isAdult synonyms genres
   title { romaji english native } coverImage { large }"""
 
 
@@ -187,7 +187,10 @@ def anilist_dump(kind: str) -> list[dict]:
     CACHE.mkdir(parents=True, exist_ok=True)
     path = CACHE / f"anilist_{kind.lower()}.json"
     if path.exists() and time.time() - path.stat().st_mtime < ANILIST_REFRESH:
-        return json.loads(path.read_text("utf-8"))
+        cached = json.loads(path.read_text("utf-8"))
+        # Dumps from before genres were requested are fetched again.
+        if not cached or "genres" in cached[0]:
+            return cached
     extra = (f", popularity_greater: {MANGA_MIN_POPULARITY}"
              if kind == "MANGA" else "")
     # AniList stops paging at page 100 (5000 results), so go year by year.
@@ -312,6 +315,7 @@ def build_anime(sites: list[dict], media: list[dict], overrides: dict) -> tuple[
                     "sc": m.get("averageScore"),
                     "p": m.get("popularity"),
                     "ep": m.get("episodes"),
+                    "g": m.get("genres") or None,
                 })
             else:
                 item.update({"f": e.get("format"), "c": e["cover"],
@@ -339,9 +343,20 @@ def build_manga(media: list[dict]) -> list[dict]:
             "c": (m.get("coverImage") or {}).get("large"),
             "sc": m.get("averageScore"),
             "p": m.get("popularity"),
+            "g": m.get("genres") or None,
         }.items() if v is not None})
     items.sort(key=lambda i: norm(i["t"]))
     return items
+
+
+def index_genres(items: list[dict]) -> list[str]:
+    """Replaces each item's genre names with indexes into the returned list."""
+    names = sorted({g for i in items for g in i.get("g", [])})
+    pos = {g: n for n, g in enumerate(names)}
+    for i in items:
+        if "g" in i:
+            i["g"] = [pos[g] for g in i["g"]]
+    return names
 
 
 # --- Output ------------------------------------------------------------------
@@ -403,11 +418,13 @@ def main() -> int:
         anime_media[m["id"]] = m
     anime, unmatched = build_anime(sites, list(anime_media.values()), overrides)
     manga = build_manga(anilist_dump("MANGA"))
+    genres = index_genres(anime + manga)
 
     data = {
         "version": 1,
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "sources": {s: sum(1 for e in sites if e["site"] == s) for s in ("jk", "tio")},
+        "genres": genres,
         "anime": anime,
         "manga": manga,
     }
