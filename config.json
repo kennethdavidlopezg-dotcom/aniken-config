@@ -1,5 +1,5 @@
 {
-  "revision": 29,
+  "revision": 30,
   "domains": {
     "jkanime": "jkanime.net",
     "tioanime": "tioanime.com"
@@ -9,25 +9,25 @@
   "disabledServers": [],
   "patterns": {},
   "update": {
-    "version": "1.14.0",
-    "build": 2028,
-    "notes": "- Varias cuentas en el mismo dispositivo: cada una guarda aparte su catálogo, sus descargas y su sesión, y eliges cuál usar al abrir la app.\n- Compartir tu perfil está más a mano, en Perfil y en Estadísticas.\n- Deslizar para recargar tarda unos segundos aunque sigas muchos animes.\n- Las descargas continúan aunque cierres la app desde recientes.\n- Abrir un manga descargado ya no lo marca como leído, y pulsar «siguiente» dos veces ya no abre dos vídeos.\n- La actividad de tus dispositivos se junta sin perder cambios.\n- Los títulos ocultos ya no aparecen en el widget ni en los avisos.\n- Instalador para Windows, con actualizaciones desde la propia app.",
+    "version": "1.14.1",
+    "build": 2029,
+    "notes": "- La barra de estado ya no se ve duplicada mientras carga tu foto de fondo.",
     "assets": {
       "arm64-v8a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.14.0/aniken-1.14.0-arm64-v8a.apk",
-        "sha256": "db52ec08ab2e9809d3e89a469523a39ad2f953d96906c7208fa5bf5edb1724aa"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.14.1/aniken-1.14.1-arm64-v8a.apk",
+        "sha256": "1394122a494d8c3232dad259ad1f02d02505973a6b11a88ad09d10aaf36547df"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.14.0/aniken-1.14.0-armeabi-v7a.apk",
-        "sha256": "79f3cca0fbb51fa622b8aff95f3948f5ca0f9bc3ebc7919b3a4fed3dce57be1b"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.14.1/aniken-1.14.1-armeabi-v7a.apk",
+        "sha256": "6c25a5b2ae3fd1ec2198e1511392e4fc41019591530f96c7be2ecd311307a8be"
       },
       "x86_64": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.14.0/aniken-1.14.0-x86_64.apk",
-        "sha256": "adf5201ccd26a20e33623a095386576d81a5fd9ba61416e43821a3ee082f9fe9"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.14.1/aniken-1.14.1-x86_64.apk",
+        "sha256": "3d8f6c5b8c050c08e985d47b6bb3bd8ccd7f2fc74b019486f72939aa679a9355"
       },
       "windows": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.14.0/aniken-1.14.0-windows.exe",
-        "sha256": "df63750990bff34ee917b8cfef91597f21aa2badf26bc1f098a2c6fbf50daea1"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.14.1/aniken-1.14.1-windows.exe",
+        "sha256": "328cd283b401c4de46908e50d34c3cef6bd7a385ebd60dac6b0e2900727d86bb"
       }
     }
   }
