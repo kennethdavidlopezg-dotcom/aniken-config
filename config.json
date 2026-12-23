@@ -1,5 +1,5 @@
 {
-  "revision": 32,
+  "revision": 33,
   "domains": {
     "jkanime": "jkanime.net",
     "tioanime": "tioanime.com"
@@ -9,21 +9,21 @@
   "disabledServers": [],
   "patterns": {},
   "update": {
-    "version": "1.16.0",
-    "build": 2031,
-    "notes": "- Ficha nueva: la portada a pantalla completa, que se enfoca al entrar.\n- Inicio se abre con tus títulos a pantalla completa, un cambio más suave entre ellos y el botón de añadir en el centro de la barra.\n- Añadir es inmediato y encuentra cualquier título. Si no existe, lo creas a mano en la misma pantalla.\n- La pantalla de editar, rediseñada.\n- Avisos de capítulos nuevos con su propia tarjeta y un solo aviso al día. Ahora vienen activados en todo tu catálogo y puedes silenciarlos título a título.\n- Los logros se celebran con animaciones nuevas.\n- Los animes en emisión muestran cuántos episodios tendrán en total.\n- Elige los títulos de una lista desde la propia lista.\n- Las imágenes de Explorar aparecen antes, y «Algo nuevo» ya no propone lo que tienes.\n- Entrada, bloqueo y selector de cuentas sin animaciones encimadas, y favoritos con estrella dorada.",
+    "version": "1.16.1",
+    "build": 2032,
+    "notes": "- La entrada es más corta: las viñetas llevan directas a Inicio.",
     "assets": {
       "arm64-v8a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.16.0/aniken-1.16.0-arm64-v8a.apk",
-        "sha256": "ad52e3481052416ed088f55b41ed9898be2e6525dc451d7b1aa5a0419b630cd2"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.16.1/aniken-1.16.1-arm64-v8a.apk",
+        "sha256": "ac8e83acbcb3f909a3952db2faae677c562c19dd28912f190c2daa57d44bc259"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.16.0/aniken-1.16.0-armeabi-v7a.apk",
-        "sha256": "8ff8714103260dee42702a7b891722a46da1f5363d13e15e8fdc3af6d36d37ee"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.16.1/aniken-1.16.1-armeabi-v7a.apk",
+        "sha256": "ee5c62bed5677822581264ac32325bf3763acc1f69f597d28875a22a1c9055cd"
       },
       "x86_64": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.16.0/aniken-1.16.0-x86_64.apk",
-        "sha256": "764da489e542e38d32d72effa9420560b1d54dcfce73e5127304e2cb74b5b132"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.16.1/aniken-1.16.1-x86_64.apk",
+        "sha256": "6cc36ebd2852cc3a9f6db753addcbb416dd208498b74d0ba32bb1a6d9050d302"
       }
     }
   }
