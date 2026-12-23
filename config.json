@@ -1,5 +1,5 @@
 {
-  "revision": 31,
+  "revision": 32,
   "domains": {
     "jkanime": "jkanime.net",
     "tioanime": "tioanime.com"
@@ -9,21 +9,21 @@
   "disabledServers": [],
   "patterns": {},
   "update": {
-    "version": "1.15.0",
-    "build": 2030,
-    "notes": "- Aniken estrena diseño: Inicio con tus portadas en 3D, el color de cada anime y efectos distintos según el género.\n- «Sorpréndeme», en Explorar: elige qué te apetece y sale un título al azar, nuevo o de tu colección.\n- Lector de manga nuevo: la página se dobla con el dedo, y el final de cada capítulo te lleva al siguiente.\n- Añadir es más rápido: busca, gira la rueda hasta tu episodio y listo.\n- Mantén pulsado tu nombre en Inicio para ver tu semana como una página de cómic.\n- Calendario, Estadísticas, Ajustes, listas, descargas y avisos, rediseñados y más claros.\n- Tu resumen de la semana se abre cada lunes, con su aviso.\n- Bienvenida, inicio de sesión, selector de cuentas, bloqueo y privacidad, con animaciones nuevas.\n- Actualizar Aniken ahora se ve paso a paso.\n- «Para ti» ya no repite el mismo anime por temporadas ni recomienda lo que ya tienes.",
+    "version": "1.16.0",
+    "build": 2031,
+    "notes": "- Ficha nueva: la portada a pantalla completa, que se enfoca al entrar.\n- Inicio se abre con tus títulos a pantalla completa, un cambio más suave entre ellos y el botón de añadir en el centro de la barra.\n- Añadir es inmediato y encuentra cualquier título. Si no existe, lo creas a mano en la misma pantalla.\n- La pantalla de editar, rediseñada.\n- Avisos de capítulos nuevos con su propia tarjeta y un solo aviso al día. Ahora vienen activados en todo tu catálogo y puedes silenciarlos título a título.\n- Los logros se celebran con animaciones nuevas.\n- Los animes en emisión muestran cuántos episodios tendrán en total.\n- Elige los títulos de una lista desde la propia lista.\n- Las imágenes de Explorar aparecen antes, y «Algo nuevo» ya no propone lo que tienes.\n- Entrada, bloqueo y selector de cuentas sin animaciones encimadas, y favoritos con estrella dorada.",
     "assets": {
       "arm64-v8a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.15.0/aniken-1.15.0-arm64-v8a.apk",
-        "sha256": "22fedf48c62e51e158e986cd39fd98d68d448e39cf6cde8d83dafb8329522ab3"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.16.0/aniken-1.16.0-arm64-v8a.apk",
+        "sha256": "ad52e3481052416ed088f55b41ed9898be2e6525dc451d7b1aa5a0419b630cd2"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.15.0/aniken-1.15.0-armeabi-v7a.apk",
-        "sha256": "06bc8acd93eb748a3a7f3450502ef90159e03b5b3c1b84373fd524ee80fc3bc1"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.16.0/aniken-1.16.0-armeabi-v7a.apk",
+        "sha256": "8ff8714103260dee42702a7b891722a46da1f5363d13e15e8fdc3af6d36d37ee"
       },
       "x86_64": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.15.0/aniken-1.15.0-x86_64.apk",
-        "sha256": "7f2027589e6f08d7dc3fcc1abd09a90f135e2b5457391c44e0afcf3c9df2b00c"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.16.0/aniken-1.16.0-x86_64.apk",
+        "sha256": "764da489e542e38d32d72effa9420560b1d54dcfce73e5127304e2cb74b5b132"
       }
     }
   }
