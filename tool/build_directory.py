@@ -260,7 +260,12 @@ def index(media: list[dict]) -> dict[str, list[dict]]:
     return idx
 
 
-def match(entry: dict, idx: dict[str, list[dict]]) -> dict | None:
+# How sure a match is: the title itself, without its "movie"/"ova" ending, or
+# only what comes before the colon.
+EXACT, SUFFIX, PREFIX = range(3)
+
+
+def match(entry: dict, idx: dict[str, list[dict]]) -> tuple[dict, int] | None:
     key = norm(entry["title"])
     candidates = idx.get(key) or []
     if not candidates:
@@ -271,15 +276,48 @@ def match(entry: dict, idx: dict[str, list[dict]]) -> dict | None:
             extras = [c for c in idx.get(base) or []
                       if c.get("format") in ("OVA", "SPECIAL", "MOVIE", "ONA")]
             if extras:
-                return max(extras, key=lambda c: c.get("popularity") or 0)
+                return max(extras, key=lambda c: c.get("popularity") or 0), SUFFIX
+    tier = EXACT
     if not candidates and ":" in entry["title"]:
+        tier = PREFIX
         candidates = idx.get(norm(entry["title"].split(":")[0])) or []
     if not candidates:
         return None
     fmt = entry.get("format")
     ok = [c for c in candidates if not fmt or c.get("format") in COMPATIBLE.get(fmt, {fmt})]
-    pool = ok or candidates
-    return max(pool, key=lambda c: c.get("popularity") or 0)
+    if tier == PREFIX and not ok:
+        return None
+    return max(ok or candidates, key=lambda c: c.get("popularity") or 0), tier
+
+
+def match_all(sites: list[dict], idx: dict[str, list[dict]], by_id: dict[int, dict],
+              overrides: dict) -> list[tuple[dict, dict | None]]:
+    """Each site title with its AniList entry, the surest matches first.
+
+    "One Piece: Episode of Nami" is not "One Piece": a match by what comes
+    before the colon only stands if no other title has that entry.
+    """
+    found: list[tuple[int, dict, dict | None]] = []
+    for e in sites:
+        forced = overrides.get(f"{e['site']}:{e['slug']}", "auto")
+        if forced == "auto":
+            hit = match(e, idx)
+        else:
+            m = by_id.get(forced) if isinstance(forced, int) else None
+            hit = (m, EXACT) if m else None
+        found.append((hit[1], e, hit[0]) if hit else (PREFIX, e, None))
+    found.sort(key=lambda f: f[0])
+    owner: dict[int, str] = {}
+    out = []
+    for tier, e, m in found:
+        if m:
+            name = norm(e["title"])
+            if tier == PREFIX and owner.get(m["id"], name) != name:
+                m = None
+            else:
+                owner.setdefault(m["id"], name)
+        out.append((e, m))
+    return out
 
 
 def year_of(m: dict) -> int | None:
@@ -291,13 +329,10 @@ def build_anime(sites: list[dict], media: list[dict], overrides: dict) -> tuple[
     idx = index(media)
     merged: dict[str, dict] = {}
     unmatched: list[str] = []
-    for e in sites:
+    for e, m in match_all(sites, idx, by_id, overrides):
         ref = f"{e['site']}:{e['slug']}"
-        forced = overrides.get(ref, "auto")
-        m = by_id.get(forced) if isinstance(forced, int) else (
-            None if forced is None else match(e, idx))
         key = f"a{m['id']}" if m else ref
-        if not m and forced == "auto":
+        if not m and overrides.get(ref, "auto") == "auto":
             unmatched.append(f"{ref}\t{e['title']}")
         item = merged.get(key)
         if item is None:
