@@ -1,5 +1,5 @@
 {
-  "revision": 37,
+  "revision": 38,
   "domains": {
     "jkanime": "jkanime.net",
     "tioanime": "tioanime.com"
@@ -9,21 +9,21 @@
   "disabledServers": [],
   "patterns": {},
   "update": {
-    "version": "1.19.1",
-    "build": 2036,
-    "notes": "- JKAnime vuelve a listar sus episodios: su web ha cambiado y la app ya la entiende.\n- TioAnime completo: aparecen las temporadas, OVA y películas que faltaban.\n- Tu colección se abre sin tirones, y sus portadas vuelan hasta su sitio.\n- Más fluidez: entrar en un título o cambiar de cuenta ya no mezcla pantallas.\n- Explorar más rápido: las portadas se ven en cuanto cargan.\n- Vídeos que fallaban: la app se salta los servidores con el vídeo borrado.",
+    "version": "1.20.0",
+    "build": 2037,
+    "notes": "- Un gachapon en Sorpréndeme: elige «Mi colección», agita el móvil, gira la manivela y abre la cápsula con algo que tienes a medias o pendiente.\n- La nieve se mueve de verdad: inclina o agita el móvil y cae hacia donde lo lleves.\n- Los episodios se ven en fotogramas, con el siguiente en grande.\n- Al eliminar algo se deshace en polvo, y tienes unos segundos para recuperarlo.\n- Seguir la historia en el manga: cada propuesta es un cartel a pantalla completa.\n- La misma voz: descubre qué personajes de tus animes comparten actor. Está al final de Inicio, junto a Tu universo.\n- Tu universo: tu colección como un cielo de galaxias por género.\n- Acceso rápido: mantén pulsada una portada y desliza hasta lo que quieras hacer.\n- Para actualizar, tira hacia abajo y estira la gota hasta que se suelte.\n- Al entrar en una cuenta, su imagen viaja hasta Inicio.\n- Cambiar de cuenta ya no pasa por una pantalla negra.\n- En Año Nuevo, enciende tus fuegos artificiales desde Inicio.",
     "assets": {
       "arm64-v8a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.19.1/aniken-1.19.1-arm64-v8a.apk",
-        "sha256": "80161ec26561a7e4257ba070fd4f791d82a713a465eb6764bc602ce9ad699e46"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.20.0/aniken-1.20.0-arm64-v8a.apk",
+        "sha256": "8ab2539ead062273cc4284dc278a21d85166a712f46eafa47612a9591d415df3"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.19.1/aniken-1.19.1-armeabi-v7a.apk",
-        "sha256": "f38111c5cc050733ef8e852949edf9bfe322e1e503f7efb4b7aeaf5f40742df2"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.20.0/aniken-1.20.0-armeabi-v7a.apk",
+        "sha256": "76066897086d8835a04e62a1e10b470535b6ad311dd3daecf3aead06b5fef1bc"
       },
       "x86_64": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.19.1/aniken-1.19.1-x86_64.apk",
-        "sha256": "940ddbbc0106910705d586275d155c1c581903fd361ec70bd525870a36fa5193"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.20.0/aniken-1.20.0-x86_64.apk",
+        "sha256": "e32c9f05b9df9f574ceed1c4f69ed1a21386302ca9199657ec4b35b646d1d925"
       }
     }
   }
