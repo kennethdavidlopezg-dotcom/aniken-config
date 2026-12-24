@@ -1,5 +1,5 @@
 {
-  "revision": 33,
+  "revision": 34,
   "domains": {
     "jkanime": "jkanime.net",
     "tioanime": "tioanime.com"
@@ -9,21 +9,21 @@
   "disabledServers": [],
   "patterns": {},
   "update": {
-    "version": "1.16.1",
-    "build": 2032,
-    "notes": "- La entrada es más corta: las viñetas llevan directas a Inicio.",
+    "version": "1.17.0",
+    "build": 2033,
+    "notes": "- Perfil nuevo: tu nivel, tus cinco favoritos, tus logros y un mural con los géneros que más te gustan.\n- «Cambiar de cuenta» está siempre a la vista en el Perfil.\n- Resúmenes nuevos del mes y del año, con dos imágenes para compartir cada uno.\n- Los resúmenes se abren en su fecha: el de la semana, los lunes; el del mes, los primeros días del siguiente; y el del año, la primera semana de enero.",
     "assets": {
       "arm64-v8a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.16.1/aniken-1.16.1-arm64-v8a.apk",
-        "sha256": "ac8e83acbcb3f909a3952db2faae677c562c19dd28912f190c2daa57d44bc259"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.17.0/aniken-1.17.0-arm64-v8a.apk",
+        "sha256": "329a762f5f3fffafcafab9317dd47eb0c40a376369c0d272eed30b38107cc01f"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.16.1/aniken-1.16.1-armeabi-v7a.apk",
-        "sha256": "ee5c62bed5677822581264ac32325bf3763acc1f69f597d28875a22a1c9055cd"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.17.0/aniken-1.17.0-armeabi-v7a.apk",
+        "sha256": "e243a597a44ad7996d2daa36ba9949aedad6057a6162c8c564e9254fe611efbf"
       },
       "x86_64": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.16.1/aniken-1.16.1-x86_64.apk",
-        "sha256": "6cc36ebd2852cc3a9f6db753addcbb416dd208498b74d0ba32bb1a6d9050d302"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.17.0/aniken-1.17.0-x86_64.apk",
+        "sha256": "5dbcbc22e55faec6bb1645cc45e78b910fbb1ee0e22db864e3395c12dc5f99fc"
       }
     }
   }
