@@ -1,5 +1,5 @@
 {
-  "revision": 34,
+  "revision": 35,
   "domains": {
     "jkanime": "jkanime.net",
     "tioanime": "tioanime.com"
@@ -9,21 +9,21 @@
   "disabledServers": [],
   "patterns": {},
   "update": {
-    "version": "1.17.0",
-    "build": 2033,
-    "notes": "- Perfil nuevo: tu nivel, tus cinco favoritos, tus logros y un mural con los géneros que más te gustan.\n- «Cambiar de cuenta» está siempre a la vista en el Perfil.\n- Resúmenes nuevos del mes y del año, con dos imágenes para compartir cada uno.\n- Los resúmenes se abren en su fecha: el de la semana, los lunes; el del mes, los primeros días del siguiente; y el del año, la primera semana de enero.",
+    "version": "1.18.0",
+    "build": 2034,
+    "notes": "- Cada película de un anime tiene su propia ficha. Tu progreso, listas y favoritos se conservan, y antes se guarda una copia por si quieres volver atrás desde Ajustes, Copia de seguridad.\n- Las obras de una misma saga van juntas en un montón que se abre en abanico.\n- «Tu colección» está justo debajo de la portada de Inicio y tiene su propia página, con buscador y filtros.\n- «Ver todo» ahora es una cuadrícula de números para llegar rápido a cualquier episodio.\n- Los próximos estrenos se abren desde su portada y se cierran arrastrando.\n- Logros nuevos, con monedas que puedes girar.\n- Toca a un personaje desde el reproductor para ver quién es.\n- Manga: una sola lista de capítulos que cambia de fuente si una falla, y los manhwas se abren en vertical.\n- Puedes usar Aniken sin crear una cuenta.\n- Al añadir un anime entra completo desde el principio, y la app ocupa menos espacio.",
     "assets": {
       "arm64-v8a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.17.0/aniken-1.17.0-arm64-v8a.apk",
-        "sha256": "329a762f5f3fffafcafab9317dd47eb0c40a376369c0d272eed30b38107cc01f"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.18.0/aniken-1.18.0-arm64-v8a.apk",
+        "sha256": "e4ac2e896407495858a03631ebe9afc06a472420309a56d7744fb5adc1c0c3af"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.17.0/aniken-1.17.0-armeabi-v7a.apk",
-        "sha256": "e243a597a44ad7996d2daa36ba9949aedad6057a6162c8c564e9254fe611efbf"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.18.0/aniken-1.18.0-armeabi-v7a.apk",
+        "sha256": "c771da046fbbbe23880f4e49fca66f7e9349b62ea97eb9f98f44dd11d9fa639e"
       },
       "x86_64": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.17.0/aniken-1.17.0-x86_64.apk",
-        "sha256": "5dbcbc22e55faec6bb1645cc45e78b910fbb1ee0e22db864e3395c12dc5f99fc"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.18.0/aniken-1.18.0-x86_64.apk",
+        "sha256": "a988e5b9548f4c2f242687d545d033c7e5ccfea862d093a199e1d0e9183f66d0"
       }
     }
   }
