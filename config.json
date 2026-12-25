@@ -1,5 +1,5 @@
 {
-  "revision": 39,
+  "revision": 40,
   "domains": {
     "jkanime": "jkanime.net",
     "tioanime": "tioanime.com"
@@ -8,26 +8,23 @@
   "aniskip": true,
   "disabledServers": [],
   "patterns": {},
+  "errorReports": true,
   "update": {
-    "version": "1.20.0",
-    "build": 2037,
-    "notes": "- Un gachapon en Sorpréndeme: elige «Mi colección», agita el móvil, gira la manivela y abre la cápsula con algo que tienes a medias o pendiente.\n- La nieve se mueve de verdad: inclina o agita el móvil y cae hacia donde lo lleves.\n- Los episodios se ven en fotogramas, con el siguiente en grande.\n- Al eliminar algo se deshace en polvo, y tienes unos segundos para recuperarlo.\n- Seguir la historia en el manga: cada propuesta es un cartel a pantalla completa.\n- La misma voz: descubre qué personajes de tus animes comparten actor. Está al final de Inicio, junto a Tu universo.\n- Tu universo: tu colección como un cielo de galaxias por género.\n- Acceso rápido: mantén pulsada una portada y desliza hasta lo que quieras hacer.\n- Para actualizar, tira hacia abajo y estira la gota hasta que se suelte.\n- Al entrar en una cuenta, su imagen viaja hasta Inicio.\n- Cambiar de cuenta ya no pasa por una pantalla negra.\n- En Año Nuevo, enciende tus fuegos artificiales desde Inicio.",
+    "version": "1.21.0",
+    "build": 2038,
+    "notes": "- Al entrar en una cuenta, las portadas de Inicio giran hasta pararse en la tuya.\n- Omikuji en Tu colección: agita el móvil hasta que salga un palito y te dirá qué ver. Sustituye al gachapon.\n- Entrar y crear cuenta: un muro de portadas que puedes mover con el dedo y que se abre en tu Inicio.\n- Cargas con vida: un disco de papel que puedes girar mientras esperas.\n- Imágenes más nítidas en toda la app. Con datos móviles solo se mejoran las que tienes delante.\n- Widget nuevo, con la portada como protagonista.\n- Tu colección está a salvo: la app te avisa si falla la copia de seguridad o si tu cuenta no se está guardando.\n- Dos dispositivos a la vez: se juntan los cambios de ambos, sin perder avances ni repetir títulos. Actualiza todos tus dispositivos para que funcione.\n- Más rápida: abre antes y va suelta aunque tengas miles de títulos.\n- Deshacer al marcar varios: cada título vuelve a donde estaba.\n- Si una web de episodios o de manga no responde, la app pasa enseguida a otra.\n- Bloqueo por cuenta: cada una tiene su PIN y su huella. Las que ya tenías conservan el de ahora.\n- Personajes del episodio: salen al momento, en español y con el vídeo en pausa.\n- La misma voz: ahora ves a quien pone la voz.\n- Mejor en Windows: se abre centrada y recuerda su tamaño, la rueda del ratón va suave, cambias de cuenta sin cerrar la ventana, usas el teclado y el botón derecho, y todo encaja en pantallas grandes.\n- Lo que tienes en «Visto» cuenta entero: en tus horas, tus logros y Tu universo, aunque no apuntaras sus episodios.\n- La app se ve siempre en oscuro: se quita el tema claro.\n- Si algo falla, la app envía un informe anónimo para poder arreglarlo, sin tu nombre ni tus títulos.",
     "assets": {
       "arm64-v8a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.20.0/aniken-1.20.0-arm64-v8a.apk",
-        "sha256": "8ab2539ead062273cc4284dc278a21d85166a712f46eafa47612a9591d415df3"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.21.0/aniken-1.21.0-arm64-v8a.apk",
+        "sha256": "02eaf728e11936eeb67e0281f25b00849a462d07081d8de7aebe392abcdcd179"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.20.0/aniken-1.20.0-armeabi-v7a.apk",
-        "sha256": "76066897086d8835a04e62a1e10b470535b6ad311dd3daecf3aead06b5fef1bc"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.21.0/aniken-1.21.0-armeabi-v7a.apk",
+        "sha256": "681da2b639f31f7388d38cd104ecd0b48b40374b1d842dfabec50a9fa3252d54"
       },
       "x86_64": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.20.0/aniken-1.20.0-x86_64.apk",
-        "sha256": "e32c9f05b9df9f574ceed1c4f69ed1a21386302ca9199657ec4b35b646d1d925"
-      },
-      "windows": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.20.0/aniken-1.20.0-windows.exe",
-        "sha256": "342e242c88f3e368f8b239804f0c4fb3d7043805c73935737b0107e4a9398b7a"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.21.0/aniken-1.21.0-x86_64.apk",
+        "sha256": "57ca129c2b373d471156f0019f2daee443c0ad80951f0655cb73150896a86161"
       }
     }
   }
