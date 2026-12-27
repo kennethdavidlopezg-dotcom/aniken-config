@@ -1,5 +1,5 @@
 {
-  "revision": 43,
+  "revision": 44,
   "domains": {
     "jkanime": "jkanime.net",
     "tioanime": "tioanime.com"
@@ -10,30 +10,26 @@
   "patterns": {},
   "errorReports": true,
   "update": {
-    "version": "1.22.1",
-    "build": 2040,
-    "notes": "- Tu cuenta, más al día: en el PC, tus cambios se guardan al dejar o cerrar la ventana, y tu nombre se actualiza en cuanto lo cambias.\n- Si creaste una cuenta y no llegaste a confirmarla, al iniciar sesión ya puedes escribir el código del correo sin esperar.",
+    "version": "1.22.2",
+    "build": 2041,
+    "notes": "- Acceso con cuenta: ahora hace falta una cuenta para usar Aniken, y las nuevas tienen que ser aprobadas. Si la usabas sin cuenta, al crearla conservas todo lo que tienes.\n- Una vez cada 7 días, Aniken necesita internet para comprobar tu acceso. El resto del tiempo sigue funcionando sin conexión.\n- Para eso, tu cuenta guarda también un código que identifica tu dispositivo.\n- Al abrir un capítulo de manga, la carga es ahora la misma que en el resto de la app.\n- Al cargar los episodios de un anime, los huecos giran hasta mostrar cada fotograma.\n- Si una obra no tiene episodios, su portada te dice por qué: aún no se ha estrenado, no se ha encontrado, no hay conexión o ha fallado la carga.\n- Al marcar un episodio o capítulo, el aviso es nuevo y siempre puedes deshacerlo. En el reproductor te ofrece además el siguiente episodio.",
     "assets": {
       "arm64-v8a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.1/aniken-1.22.1-arm64-v8a.apk",
-        "sha256": "5c7f076cd018462a1a6a994aba99e85e8844ae8d0f8a2786befdcfe6d0775658"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.2/aniken-1.22.2-arm64-v8a.apk",
+        "sha256": "eb94510d1d12eb274f79a261960a40afa88cead91bca3e6ae4a69e221ed2edf5"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.1/aniken-1.22.1-armeabi-v7a.apk",
-        "sha256": "79b6f933cbd0bc7c805b33ae7b49add8c7601ef604c524f048ef0306d1b6565f"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.2/aniken-1.22.2-armeabi-v7a.apk",
+        "sha256": "63850239653548ac81f2a324ea3f7690315b23c09e03b83a006fa9ad8e84414d"
       },
       "x86_64": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.1/aniken-1.22.1-x86_64.apk",
-        "sha256": "b26605e540863bee70e43341f7bd2b91ac4c789d60668c566db496a30d56c7eb"
-      },
-      "windows": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.1/aniken-1.22.1-windows.exe",
-        "sha256": "b56059b467beb658d5bdbccb1ccf5c04919090f806059e25ce2d13c2b111c6da"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.2/aniken-1.22.2-x86_64.apk",
+        "sha256": "3034bd25b8a66ee4059e687745b26943d0ce824318b90a09200fb04cbc5f6309"
       }
     }
   },
   "minBuild": {
-    "android": 2040,
+    "android": 2041,
     "windows": 2040
   }
 }
