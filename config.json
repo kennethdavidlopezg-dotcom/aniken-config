@@ -1,5 +1,5 @@
 {
-  "revision": 44,
+  "revision": 45,
   "domains": {
     "jkanime": "jkanime.net",
     "tioanime": "tioanime.com"
@@ -25,11 +25,15 @@
       "x86_64": {
         "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.2/aniken-1.22.2-x86_64.apk",
         "sha256": "3034bd25b8a66ee4059e687745b26943d0ce824318b90a09200fb04cbc5f6309"
+      },
+      "windows": {
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.2/aniken-1.22.2-windows.exe",
+        "sha256": "28b3f07bd1ae4c81f5b7431587055cfbd9eb1632f4b3c55db4e05632848a94e6"
       }
     }
   },
   "minBuild": {
     "android": 2041,
-    "windows": 2040
+    "windows": 2041
   }
 }
