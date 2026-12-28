@@ -1,5 +1,5 @@
 {
-  "revision": 46,
+  "revision": 47,
   "domains": {
     "jkanime": "jkanime.net",
     "tioanime": "tioanime.com"
@@ -10,30 +10,30 @@
   "patterns": {},
   "errorReports": true,
   "update": {
-    "version": "1.22.3",
-    "build": 2042,
-    "notes": "- Nuevas fuentes de episodios: AnimeFenix para anime y DoramasFlix para doramas. Se eligen en la ficha y son solo para ver, sin descargas.\n- Para ver un dorama, añade una serie con su enlace de DoramasFlix y aparecerán sus episodios.\n- Nueva fuente de manga: MangaOni, que se suma a MangaDex, ManhwaWeb y NovelCool.\n- En el PC, las portadas anchas ocupan todo el ancho sin cortar las caras, y los episodios se abren a pantalla completa.\n- Si cierras la ficha de una obra antes de que termine de cargar, sus datos se completan igualmente.\n- Las descargas de las actualizaciones van ahora de una en una.",
+    "version": "1.22.4",
+    "build": 2043,
+    "notes": "- Nuevo: add-ons de Stremio para ver películas y series. Están en Ajustes, Reproducción, Add-ons. Vienen cuatro puestos y puedes añadir cualquier otro con su enlace.\n- Al ver algo, se prueba el primer add-on de tu lista y, si no lo tiene, el siguiente. Para cambiar cuál se usa primero, cambia el orden de la lista.\n- Lo que está en castellano o latino sale primero. Los torrents se abren en el navegador de la app.\n- Los subtítulos de los add-ons se eligen en el reproductor, con su idioma.\n- Explorar tiene secciones nuevas de películas y series.\n- Los doramas encuentran mejor su ficha y abren su reproductor en el navegador de la app.\n- Volver a ver una película la pone directamente, sin pasar por su lista.\n- En el PC, la estrella y el menú de la ficha ya no quedan bajo los botones de la ventana, y en Explorar ya no se ve una raya bajo la portada.\n- El aviso de novedades enseña cada obra una sola vez.",
     "assets": {
       "arm64-v8a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.3/aniken-1.22.3-arm64-v8a.apk",
-        "sha256": "4ef38c79038f66f7eb775165e555d3523e9f576af40b3d3a19a9fac69cabe51b"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.4/aniken-1.22.4-arm64-v8a.apk",
+        "sha256": "5beff05ba74fdebc31bb2a2e3f7c9ed616e805310defefc51c180ace36b6027b"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.3/aniken-1.22.3-armeabi-v7a.apk",
-        "sha256": "abf52f31c1771dad117f05061828556ec5d309a826f86846cd2f45902d6a74e6"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.4/aniken-1.22.4-armeabi-v7a.apk",
+        "sha256": "afea0f90bc383fd4ada46d73012571a202103449155a176e8e3c0de4dabd0e3a"
       },
       "x86_64": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.3/aniken-1.22.3-x86_64.apk",
-        "sha256": "4ecfdaa29038e0041248fbd16150b31cd2c1d0b2f0fe98ce36ab958f8354eb59"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.4/aniken-1.22.4-x86_64.apk",
+        "sha256": "f9cdc7898628b28fd514dd286279ee21036742700056aa0c474570bc6b6d990b"
       },
       "windows": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.3/aniken-1.22.3-windows.exe",
-        "sha256": "290de9f3f1e7a8d8d700b7cc97790d0cdd07e3fb9cde714a5602ec93e80f8835"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.4/aniken-1.22.4-windows.exe",
+        "sha256": "fc02be0d9533e6468a12c08c5a12f3cf6470f7e8334a0e8c0904ed6f5124ef82"
       }
     }
   },
   "minBuild": {
-    "android": 2042,
-    "windows": 2042
+    "android": 2043,
+    "windows": 2043
   }
 }
