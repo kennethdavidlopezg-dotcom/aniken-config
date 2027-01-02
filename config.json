@@ -1,5 +1,5 @@
 {
-  "revision": 48,
+  "revision": 49,
   "domains": {
     "jkanime": "jkanime.net",
     "tioanime": "tioanime.com"
@@ -10,30 +10,30 @@
   "patterns": {},
   "errorReports": true,
   "update": {
-    "version": "1.22.5",
-    "build": 2044,
-    "notes": "- Las webs de episodios ya no enlazan otra obra cuando no tienen la que buscas.\n- Los add-ons dan los vídeos antes: en cuanto contesta el que decide, ya no se espera al más lento.\n- En Explorar, las filas de los add-ons cargan al llegar a ellas, y si un catálogo falla se puede reintentar.\n- Al añadir algo desde un add-on que ya está en tu lista, se abre su ficha en lugar de duplicarlo.\n- Un corte de conexión ya no hace que una obra figure como no encontrada durante una semana.\n- Los subtítulos en español latino y portugués de Brasil se distinguen bien.",
+    "version": "1.22.6",
+    "build": 2046,
+    "notes": "- En «Ver todos», la parte y el tramo se eligen en cuadrados: temporadas, OVA y especiales salen agrupados, con lo que llevas visto en cada uno.\n- Al añadir un título, «Abrir ficha» te lleva directamente a él.\n- Al entrar en tu cuenta, las portadas corren y caen con más fluidez, sobre todo en el PC.\n- Los logros esperan a que termine la entrada para salir.\n- La ventana de novedades sale una sola vez por cada novedad; ya no se repite cada vez que entras.\n- En el PC, el tabulador llega a las portadas de Inicio, Explorar y Próximamente: pasa de una fila a otra, las flechas izquierda y derecha mueven dentro de la fila y Entrar abre la ficha.",
     "assets": {
       "arm64-v8a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.5/aniken-1.22.5-arm64-v8a.apk",
-        "sha256": "34212f90bd170a33d7d36e10ecc0e5d2acbfe068dd813979f92d47c5daef8b4f"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.6/aniken-1.22.6-arm64-v8a.apk",
+        "sha256": "898bb342eda96195682c5bf387c043d2f5e39b871c6e8379bc28f2ee2e014254"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.5/aniken-1.22.5-armeabi-v7a.apk",
-        "sha256": "96f51c3f043b410e6f502a0e6b05c3f5d1d68d126450766d36f5c1aa185e3e5b"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.6/aniken-1.22.6-armeabi-v7a.apk",
+        "sha256": "43c6351de38e58d545dd3a68805fc39f316190c18f856ac55e9cbf3f44216669"
       },
       "x86_64": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.5/aniken-1.22.5-x86_64.apk",
-        "sha256": "f4c91227a8dba737fd1a47e857a530a9c0a5afb6fce44dd7d2e4e3174c652a70"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.6/aniken-1.22.6-x86_64.apk",
+        "sha256": "f1ba75138f47d650778b80c3b784badf3c01cc28b0120980ae918e24b7ffe4c2"
       },
       "windows": {
-        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.5/aniken-1.22.5-windows.exe",
-        "sha256": "f03c6347766ff0538436bf8dee8ebe51b49ea204503cf03698130c18d76fb415"
+        "url": "https://github.com/kennethdavidlopezg-dotcom/aniken-config/releases/download/v1.22.6/aniken-1.22.6-windows.exe",
+        "sha256": "926fa2c2f44bbc01e6fb34ede30c4bfd1aa62ae7be95d5af5557d8fbe40a7487"
       }
     }
   },
   "minBuild": {
-    "android": 2044,
-    "windows": 2044
+    "android": 2046,
+    "windows": 2046
   }
 }
